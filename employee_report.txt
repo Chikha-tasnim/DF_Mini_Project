@@ -1,0 +1,12 @@
+=== CONFIDENTIAL EMPLOYEE REPORT ===
+Name: John Smith
+Employee ID: EMP-4892
+Department: Finance
+Date: 2025-10-30
+
+Summary: Employee accessed restricted financial databases
+outside of authorized working hours. A 250 MB file transfer
+to an external USB storage device was detected on 2025-10-28.
+
+Recommended action: Account suspension pending investigation.
+Classification: INTERNAL — RESTRICTED ACCESS

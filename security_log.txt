@@ -1,0 +1,8 @@
+=== SECURITY AUDIT LOG — ACME CORPORATION ===
+2025-10-28 02:15:33 LOGIN  SUCCESS user=jsmith src=10.0.0.45
+2025-10-28 02:18:41 ACCESS /finance/Q3_report.xlsx
+2025-10-28 02:22:09 ACCESS /finance/salary_2026.xlsx
+2025-10-28 02:31:09 COPY   250MB -> USB_DEVICE_SN#4892A
+2025-10-28 02:45:17 LOGOUT user=jsmith
+2025-10-29 14:00:01 LOGIN  FAIL x3 user=jsmith (locked)
+2025-11-01 08:12:22 ADMIN  Account suspended by security@acme.com
